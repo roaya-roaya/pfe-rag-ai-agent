@@ -1,0 +1,29 @@
+# ============================================
+# RAG AI Agent — Python Dependencies
+# ============================================
+
+# --- Web Framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.17
+
+# --- Environment ---
+python-dotenv==1.0.1
+
+# --- LangChain Core ---
+langchain==0.3.14
+langchain-openai==0.2.14
+langchain-community==0.3.14
+langchain-chroma==0.2.0
+
+# --- LangGraph (AI Agent) ---
+langgraph==0.2.60
+
+# --- Vector Store ---
+chromadb==0.5.23
+
+# --- PDF Processing ---
+pypdf==5.1.0
+
+# --- Utilities ---
+tiktoken==0.8.0
